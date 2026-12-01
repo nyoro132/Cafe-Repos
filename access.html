@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="カフェ ルポの営業時間、定休日と、お店までの道順をご紹介します。">
+  <title>店舗情報・アクセス | Cafe Repos</title>
+  <link rel="icon" type="image/svg+xml" href="./images/brand.svg">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./index.html">
+        <img src="./images/brand.svg" width="44" height="44" alt="">
+        <span><span class="brand-name" lang="fr">Cafe Repos</span><span class="brand-reading">カフェ ルポ</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="menu-label">メニュー</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+        <a href="./index.html">ホーム</a>
+        <a href="./menu.html">メニュー・こだわり</a>
+        <a href="./access.html" aria-current="page">店舗情報・アクセス</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="shell page-intro">
+      <p class="eyebrow" lang="en">Visit Us</p>
+      <h1>店舗情報・アクセス</h1>
+      <p>緑町駅から歩いて約5分。<br class="wide-break">小さな公園のそば、深緑のひさしが目印です。</p>
+    </header>
+
+    <section class="shell shop-section" aria-labelledby="shop-title">
+      <img src="./images/window.svg" width="1000" height="810" alt="木のテーブルと椅子が並ぶカフェの窓辺のイラスト">
+      <div class="shop-copy">
+        <p class="eyebrow" lang="en">Shop Information</p>
+        <h2 id="shop-title">カフェ ルポ</h2>
+        <dl class="shop-facts">
+          <div><dt>所在地</dt><dd>緑町2丁目8-1 シロ木ビル1階</dd></div>
+          <div><dt>営業時間</dt><dd>10:00〜18:00（ラストオーダー 17:30）</dd></div>
+          <div><dt>定休日</dt><dd>水曜日</dd></div>
+          <div><dt>席数</dt><dd>16席（カウンター4席、テーブル12席）</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="shell directions" aria-labelledby="directions-title">
+      <div class="section-heading">
+        <p class="eyebrow" lang="en">Directions</p>
+        <h2 id="directions-title">駅からの道順</h2>
+        <ol>
+          <li>緑町駅の南口を出て、通りを南へ進みます。</li>
+          <li>緑町公園の手前の角を右に曲がります。</li>
+          <li>通りの右手、深緑のひさしのお店です。</li>
+        </ol>
+        <p class="map-note">店舗・所在地・案内図は架空の設定です。</p>
+      </div>
+      <img src="./images/map.svg" width="800" height="480" alt="緑町駅南口から南へ進み、緑町公園手前で右に曲がるとカフェ ルポに着く案内図" loading="lazy">
+    </section>
+
+    <div class="shell visit-link">
+      <a class="button" href="./menu.html">メニューを見る</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="footer-brand" href="./index.html" lang="fr">Cafe Repos</a>
+      <p>架空のカフェを紹介するWebサイトです。</p>
+    </div>
+  </footer>
+</body>
+</html>

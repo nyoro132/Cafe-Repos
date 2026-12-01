@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <defs>
+    <pattern id="paper" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r=".65" fill="#a8936b" opacity=".32"/>
+    </pattern>
+  </defs>
+  <path d="M0 0h800v480H0z" fill="#ebe2cd"/>
+  <path d="M0 0h800v480H0z" fill="url(#paper)"/>
+  <path d="M420 331h285v101H420z" fill="#bec8a7" stroke="#a0aa8b" stroke-width="2"/>
+  <path d="M430 379h265m-182-40v84m83-84v84" stroke="#d7dec5" stroke-width="5"/>
+  <g fill="#6e8867">
+    <circle cx="446" cy="353" r="7"/><circle cx="467" cy="357" r="9"/><circle cx="477" cy="345" r="6"/>
+    <circle cx="650" cy="407" r="8"/><circle cx="671" cy="408" r="12"/><circle cx="692" cy="395" r="7"/>
+  </g>
+  <path d="M105 128v352M554 92v199M0 296h800M717 0v480" fill="none" stroke="#d3c6ab" stroke-width="36"/>
+  <path d="M105 128v352M554 92v199M0 296h800M717 0v480" fill="none" stroke="#fff8e9" stroke-width="29"/>
+  <path d="M0 83h800" fill="none" stroke="#9d927d" stroke-width="11"/>
+  <path d="M0 83h800" fill="none" stroke="#f6ecd5" stroke-width="3" stroke-dasharray="15 9"/>
+  <path d="M481 49h146a12 12 0 0 1 12 12v43a12 12 0 0 1-12 12H481a12 12 0 0 1-12-12V61a12 12 0 0 1 12-12z" fill="#3c5245"/>
+  <path d="M554 150v146H280v-49" fill="none" stroke="#986342" stroke-linecap="round" stroke-linejoin="round" stroke-width="8" stroke-dasharray="1 16"/>
+  <circle cx="554" cy="150" r="7" fill="#986342"/>
+  <path d="M280 241c-17-18-27-28-27-43a27 27 0 0 1 54 0c0 15-10 25-27 43z" fill="#984f42"/>
+  <circle cx="280" cy="198" r="9" fill="#fff1d5"/>
+  <path d="M212 120h136a10 10 0 0 1 10 10v24a10 10 0 0 1-10 10H212a10 10 0 0 1-10-10v-24a10 10 0 0 1 10-10z" fill="#984f42"/>
+  <g text-anchor="middle" font-family="Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif" font-size="24" font-weight="600">
+    <text x="554" y="91" fill="#fff8e9">緑町駅</text>
+    <text x="280" y="151" fill="#fff8e9">カフェ ルポ</text>
+    <text x="557" y="389" fill="#2b4436">緑町公園</text>
+    <text x="611" y="156" fill="#3e493a">南口</text>
+  </g>
+  <g transform="translate(63 383)">
+    <path d="M0 1-9 19 0 16l9 3z" fill="#3e493a"/>
+    <text x="0" y="46" text-anchor="middle" font-family="Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="19" fill="#3e493a">北</text>
+  </g>
+</svg>

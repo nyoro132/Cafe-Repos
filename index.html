@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="喫茶ルポは、丁寧に淹れたコーヒーと手作りのおやつが楽しめる架空のカフェです。">
+  <title>喫茶ルポ | Cafe Repos</title>
+  <link rel="icon" type="image/svg+xml" href="./images/brand.svg">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./index.html">
+        <img src="./images/brand.svg" width="44" height="44" alt="">
+        <span><span class="brand-name" lang="fr">Cafe Repos</span><span class="brand-reading">カフェ ルポ</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="menu-label">メニュー</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+        <a href="./index.html" aria-current="page">ホーム</a>
+        <a href="./menu.html">メニュー・こだわり</a>
+        <a href="./access.html">店舗情報・アクセス</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow" lang="en">Coffee &amp; Homemade Sweets</p>
+          <h1 id="hero-title">日常に、<br>ひと息を。</h1>
+          <p>豆の香りがふわりと広がる一杯と、<br class="wide-break">お店で焼き上げた、やさしい甘さのおやつ。</p>
+          <a class="button button-light" href="./menu.html">メニューを見る</a>
+        </div>
+        <figure class="slideshow" data-slideshow aria-label="カフェのイラストギャラリー">
+          <div class="slide-images">
+            <img src="./images/coffee.svg" width="1000" height="810" alt="緑のテーブルに置かれた、コーヒーカップと真鍮のスプーンのイラスト" data-slide data-caption="ルポオリジナルブレンド">
+            <img src="./images/cake.svg" width="1000" height="810" alt="生成りの皿に載ったチーズケーキと季節のベリーのイラスト" data-slide data-caption="自家製ベイクドチーズケーキ" hidden>
+            <img src="./images/window.svg" width="1000" height="810" alt="光の差す窓辺にテーブルと椅子を置いた店内のイラスト" data-slide data-caption="光が差し込む窓辺の席" hidden>
+          </div>
+          <figcaption class="slide-bar">
+            <span class="slide-position" data-position aria-hidden="true">01 / 03</span>
+            <span class="slide-caption" data-caption-text>ルポオリジナルブレンド</span>
+            <span class="sr-only" data-announcement aria-live="polite" aria-atomic="true"></span>
+            <div class="slide-controls" data-controls hidden>
+              <button type="button" data-prev aria-label="前のイラスト">前へ</button>
+              <button class="play-toggle" type="button" data-play aria-label="自動切り替えを一時停止"><span class="play-icon" aria-hidden="true"></span></button>
+              <button type="button" data-next aria-label="次のイラスト">次へ</button>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="shell story" aria-labelledby="story-title">
+      <div class="section-heading">
+        <p class="eyebrow" lang="en">About Cafe Repos</p>
+        <h2 id="story-title">香りを待つ時間も、<br>ごちそうです。</h2>
+      </div>
+      <div class="story-copy">
+        <p>「Repos（ルポ）」は、フランス語で休息という意味。読書の途中にも、誰かと語らう午後にも、気軽に立ち寄れる小さなカフェです。</p>
+        <p>ご注文ごとに豆を挽き、ハンドドリップでゆっくりと。店内で焼くおやつは、コーヒーと一緒に味わいたくなる甘さを大切にしています。</p>
+      </div>
+    </section>
+
+    <section class="shell home-details" aria-label="メニューと店舗のご案内">
+      <article class="feature">
+        <a href="./menu.html">
+          <img src="./images/cake.svg" width="1000" height="810" alt="" loading="lazy">
+          <div class="feature-copy">
+            <p class="eyebrow" lang="en">Menu</p>
+            <h2>コーヒーと手作りおやつ</h2>
+            <p>自家製チーズケーキと、香り豊かなルポブレンド。</p>
+            <span class="text-link">メニュー・こだわり</span>
+          </div>
+        </a>
+      </article>
+      <article class="feature">
+        <a href="./access.html">
+          <img src="./images/window.svg" width="1000" height="810" alt="" loading="lazy">
+          <div class="feature-copy">
+            <p class="eyebrow" lang="en">Visit</p>
+            <h2>窓辺で過ごす午後</h2>
+            <p>営業時間は10:00〜18:00。水曜定休。</p>
+            <span class="text-link">店舗情報・アクセス</span>
+          </div>
+        </a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="footer-brand" href="./index.html" lang="fr">Cafe Repos</a>
+      <p>架空のカフェを紹介するWebサイトです。</p>
+    </div>
+  </footer>
+</body>
+</html>
